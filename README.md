@@ -40,6 +40,22 @@ C 的参考图为 2026-11-27 5 秒版视频的首帧。D 必须用 ComfyUI 0.45.
 - **均衡**：C（干净、无坏帧、比 B 快 5 倍多，但偏暗、偏柔、猫几乎不动）。
 - **D 最快，但暂不合格**：中间帧画质好、猫脸清晰，但首尾 3 帧是涂鸦，须先修边界帧问题（或剪掉首尾帧）才能采用。
 
+## 原始信息来源
+
+- MiniMax H3 Kaggle 部署指南（Cyaraon / Eros Labs）：https://mp.weixin.qq.com/s/ygZhCodO1Infld2fTGIq2w
+- H3-Tiny 文章（JimmyMo / 产品经理逛世界）：https://mp.weixin.qq.com/s/Ba23HX7BAOldiKm0EjguUQ
+- pi-H3 文章（跬步AI之旅）：https://mp.weixin.qq.com/s/NbtCFWi5Ha6Dpb6a13Z2EA
+- Qwen3.5-9B 编码器替换文章（源见卓识 / netgod）：https://mp.weixin.qq.com/s/n8A8VXHgWaUGwaGQktl5wg
+- H3 Image 印花提取文章（closerAI）：https://aigc.douyoubuy.cn/2026/11/23/422836/
+- 底座 Kaggle 笔记本（fork）：https://www.kaggle.com/code/thomashassis/minimax-h3-on-kaggle-t4-2-with-comfyui
+- D 候选 Kaggle 笔记本：https://www.kaggle.com/code/giannacathie/candidate-d-pi-h3-dwd/edit
+- MiniMax-H3 官方仓库：https://github.com/MiniMax-AI/MiniMax-H3
+- MiniMax-H3 权重（Hugging Face）：https://huggingface.co/Comfy-Org/MiniMax-H3
+- H3-Tiny 权重（Hugging Face）：https://huggingface.co/H3-Tiny/MiniMax-H3-Tiny-ComfyUI
+- pi-H3 适配器（Hugging Face）：https://huggingface.co/Lakonik/pi-H3
+- ComfyUI-piFlow 插件：https://github.com/Lakonik/ComfyUI-piFlow
+- Qwen3.5-H3 节点：https://github.com/alisson-anjos/ComfyUI-Qwen3.5-H3
+
 ## 文档
 
 - `docs/deployment.md` — 四个候选的部署过程（Kaggle 会话、权重下载、ComfyUI 版本、踩过的坑）
